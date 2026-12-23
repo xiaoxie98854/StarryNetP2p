@@ -6,7 +6,7 @@
 
 [![version](https://img.shields.io/badge/version-1.3.5-3ddc97?style=flat-square)]()
 [![java](https://img.shields.io/badge/Java-17-orange?style=flat-square)]()
-[![platform](https://img.shields.io/badge/platform-Windows-blue?style=flat-square)]()
+[![platform](https://img.shields.io/badge/platform-Windows/Linux/Mac/Android-blue?style=flat-square)]()
 [![license](https://img.shields.io/badge/license-Closed_Origin-d9d9d9?style=flat-square)]()
 
 </div>
